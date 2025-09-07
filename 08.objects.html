@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>objects</title>
+</head>
+<body>
+<script>
+    const product={
+        name : 'socks',
+        price:1090,
+        discount : 10
+    };
+    console.log(product);
+    product.name='cotton socks';
+    console.log(product);
+    product.newproperty=true;
+    console.log(product);
+    delete product.newproperty;
+    console.log(product);
+    product.name='socks';
+    product.stock='avaliable';
+    console.log(product);
+    console.log(product['name']);
+    const products={
+        name:'shirt',
+        ratings :{
+           starts: 4.5
+        },
+        fun: function function1(){
+            console.log('hi');
+        }
+    }
+    console.log(products);
+    console.log(products.ratings.starts);
+    console.log(products.fun);
+    console.log(JSON.stringify(products));
+    const jsonstring=JSON.stringify(products);
+    console.log(JSON.parse(jsonstring));
+    console.log('hello'.length);
+    console.log('hello'.toUpperCase());
+    const obj1={
+        message:"hello"
+    };
+    
+</script>
+</body>
+</html>

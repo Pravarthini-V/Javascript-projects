@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock paper Scissors</title>
+</head>
+<body>
+    <p>Rock paper Scissors</p>
+    <button 
+    onclick="
+   let randomnumber=Math.random();
+    let computermove='';
+    if(randomnumbers>=0 && randomnumbers<1/3){
+        computermove='rock';
+    }else if(randomnumbers >=1/3 && randomnumbers <2/3){
+         computermove='paper'
+    }else if(randomnumbers >=2/3 && randomnumbers <1 ){
+         computermove='scissors';
+    }
+     console.log(computermove);
+     let result='';
+     if(computermove==='rock'){
+        result='tie';
+     }
+     else if(computermove==='paper'){
+        result='loose';
+     }
+     else if(computermove==='scissors'){
+        result='win';
+     }
+     alert(`Your move is rock and computer move is ${computermove} and you ${result}`);
+    "
+    >Rock</button>
+    <button  onclick="
+    let randomnumbers=Math.random();
+    let computermoves='';
+    if(randomnumbers>=0 && randomnumbers<1/3){
+        computermoves='rock';
+    }else if(randomnumbers >=1/3 && randomnumbers <2/3){
+         computermoves='paper'
+    }else if(randomnumbers >=2/3 && randomnumbers <1 ){
+         computermoves='scissors';
+    }
+     console.log(computermoves);
+     let results='';
+     if(computermoves==='rock'){
+        results='win';
+     }
+     else if(computermoves==='paper'){
+        results='tie';
+     }
+     else if(computermoves==='scissors'){
+        results='loose';
+     }
+     alert(`Your move is rock and computer move is ${computermoves} and you ${results}`);
+    ">Paper</button>
+    <button  
+     onclick="
+    let randomnumberss=Math.random();
+    let computermovess='';
+    if(randomnumberss>=0 && randomnumberss<1/3){
+        computermovess='rock';
+    }else if(randomnumberss >=1/3 && randomnumberss <2/3){
+         computermovess='paper'
+    }else if(randomnumberss >=2/3 && randomnumberss <1 ){
+         computermovess='scissors';
+    }
+     console.log(computermovess);
+     let resultss='';
+     if(computermovess==='rock'){
+        resultss='loose';
+     }
+     else if(computermovess==='paper'){
+        resultss='win';
+     }
+     else if(computermovess==='scissors'){
+        resultss='tie';
+     }
+     alert(`Your move is rock and computer move is ${computermovess} and you ${resultss}`);
+    "
+    >Scissors</button>
+    <script>
+
+    </script>
+</body>
+</html>

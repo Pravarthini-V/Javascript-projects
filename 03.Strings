@@ -1,0 +1,13 @@
+syntax rules for the strings
+'some'+'text' 
+'sometext'
+'some' +'more'+'text'
+'somemoretext'
+typeof 2
+'number'
+typeof 'str'
+'string'
+'hello' + 3
+convert to 'hello3'
+type coercion is happened here 3 is converted to string
+ 

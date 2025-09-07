@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock paper Scissors</title>
+</head>
+<style>
+    #btn{
+        background-color:  black;
+        color: white;
+        padding: 8px;
+         border-radius: 20px;
+         box-shadow: 10px 10px 5px white;
+    }
+</style>
+<body>
+   <p>Youtube subscribe button</p>
+   <button id="btn" onclick="subfunc()">Subscribe</button>
+    <script>
+   function     subfunc()
+        {
+        const subvara=document.getElementById('btn').innerHTML;
+        if(subvara==='Subscribe'){
+            document.getElementById('btn').innerHTML='Subscribed';
+        }
+        else{
+            document.getElementById('btn').innerHTML='Subscribe';
+        }
+        }
+    </script>
+</body>
+</html>

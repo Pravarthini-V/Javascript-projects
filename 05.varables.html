@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+<body>
+    <button onclick=" cartdisaply()
+        console.log(`cartquantity:${cartquantity}`);
+        ">Show quantity</button>
+    <button onclick=" cartdisaply()
+     cartquantity=cartquantity+1;
+     console.log(`Added to cart ${cartquantity}`);
+    ">Add to cart</button>
+    <button onclick=" cartdisaply()
+    cartquantity=cartquantity+2;
+    console.log(`cartquantity+2 ${cartquantity}`);
+    "
+    >+2</button>
+    <button onclick=" cartdisaply()
+    cartquantity=cartquantity+3;
+    console.log(`cartquantity+3 ${cartquantity}`);
+    ">+3</button>
+    <button onclick=" cartdisaply()
+    cartquantity=0;
+    console.log(cartquantity);
+    "
+    >Reset cart</button>
+    <p id="cartdisaply"></p>
+    <script>
+        let cartquantity=0;
+        function cartdisaply(){
+             const varables=document.getElementById("cartdisaply");
+             varables.innerText=`Cartquantity ${cartquantity}`;
+        }
+    </script>
+</body>
+</html>
